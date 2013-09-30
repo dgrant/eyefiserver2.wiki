@@ -19,7 +19,6 @@ You should be able to connect to your DSM as root. In the following we suppose t
 * Deploy the script eyefiserver.py and put it in /usr/local/bin
 
     PC> scp eyefiserver.py root@DSM:/usr/local/bin
-    
     DSM> cd /usr/local/bin
     DSM> chmod uog+x eyefiserver.py
 
