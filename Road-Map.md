@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 This will detail the features/bug-fixes that will be included in upcoming releases.
 
 # 0.1
