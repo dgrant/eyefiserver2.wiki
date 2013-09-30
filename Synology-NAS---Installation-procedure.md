@@ -22,27 +22,22 @@ PC> scp eyefiserver.py root@DSM:/usr/local/bin
 DSM> cd /usr/local/bin
 DSM> chmod uog+x eyefiserver.py
 
-  * Deploy the configuration file:
+* Deploy the configuration file:
 
-{{{
 PC> scp eyefiserver.conf root@DSM:/etc
-}}}
 
-== Testing ==
+## Testing
 
 It is time to test the service, running:
 
-{{{
 DSM> /usr/local/bin/eyefiserver.py start /etc/eyefiserver.conf /var/log/eyefiserver.log
-}}}
 
 If the transfer is working, it's time to enable it as a service !
 
-== Service ==
+## Service
 
 At http://forum.synology.com/enu/viewtopic.php?f=27&t=58193 the author shows how to monitor the process to kill it when stopping it. Nevertheless, the current version of eyefiserver.py already implements a starting and stopping procedure. Thus, a more simple script works fine:
 
-{{{
 #!/bin/sh
 
 case $1 in
@@ -62,31 +57,24 @@ case $1 in
       $0 start
    ;;
 esac
-}}}
 
- * Deploy it on the Synology NAS:
+* Deploy it on the Synology NAS:
 
-{{{
 PC> scp S99EyeFiServer.sh root@DSM:/usr/local/etc/rc.d
-
 DSM> cd /usr/local/etc/rc.d
 chmod uog+x S99EyeFiServer.sh
-}}}
 
 Then stopping/starting should work:
 
-{{{
 /usr/local/etc/rc.d/S99EyeFiServer.sh stop
 Stoping EyeFi server...
-}}}
+
 (sometimes the stopping procedure does not finish, which is not so much problematic because the system will probably kill the procedure when the user halts the NAS)
 
-{{{
 /usr/local/etc/rc.d/S99EyeFiServer.sh start
 Starting EyeFi server...
 EyeFiServer started
-}}}
 
-== Disable SSH ==
+## Disable SSH
 
- * Disable SSH (security !), as it is not required anymore...
+* Disable SSH (security !), as it is not required anymore...
