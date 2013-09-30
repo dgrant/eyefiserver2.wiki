@@ -1,19 +1,16 @@
-#summary Installation procedure for a Synology NAS
-
-= Introduction =
-
+# Introduction
 First for all, you should use the git version of eyefiserver2. The packages of the download page are not really up to date.
 
 The following gives details about the deployment of eyefiserver2 on a Synology NAS that runs DSM > 4.1.
 
-= Details =
+# Details 
 
-== Needed pagkages and services ==
+## Needed pagkages and services
 
- * Enable ssh, in order to be able to deploy the script (Go to the "Terminal" icon in the configuration pannel)
- * In the package center, install the Python package (currently it provides python > 2.7.1)
+* Enable ssh, in order to be able to deploy the script (Go to the "Terminal" icon in the configuration pannel)
+* In the package center, install the Python package (currently it provides python > 2.7.1)
 
-== Deploying eyefiserver2 ==
+## Deploying eyefiserver2
 
 You should be able to connect to your DSM as root. In the following we suppose that:
 
