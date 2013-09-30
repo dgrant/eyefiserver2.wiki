@@ -60,9 +60,9 @@ At http://forum.synology.com/enu/viewtopic.php?f=27&t=58193 the author shows how
 
 * Deploy it on the Synology NAS:
 
-    PC> scp S99EyeFiServer.sh root@DSM:/usr/local/etc/rc.d
-    DSM> cd /usr/local/etc/rc.d
-    chmod uog+x S99EyeFiServer.sh
+        PC> scp S99EyeFiServer.sh root@DSM:/usr/local/etc/rc.d
+        DSM> cd /usr/local/etc/rc.d
+        chmod uog+x S99EyeFiServer.sh
 
 Then stopping/starting should work:
 
