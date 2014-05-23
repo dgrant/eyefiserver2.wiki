@@ -40,6 +40,7 @@ At http://forum.synology.com/enu/viewtopic.php?f=27&t=58193 the author shows how
 
     #!/bin/sh
 
+    eyefiserver=/usr/local/bin/eyefiserver.py 
     case $1 in
        start)
           echo "Starting EyeFi server..."
