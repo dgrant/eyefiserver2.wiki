@@ -5,7 +5,7 @@ The following gives details about the deployment of eyefiserver2 on a Synology N
 
 # Details 
 
-## Needed pagkages and services
+## Needed packages and services
 
 * Enable ssh, in order to be able to deploy the script (Go to the "Terminal" icon in the configuration pannel)
 * In the package center, install the Python package (currently it provides python > 2.7.1)
@@ -48,7 +48,7 @@ At http://forum.synology.com/enu/viewtopic.php?f=27&t=58193 the author shows how
        ;;
 
        stop)
-          echo "Stoping EyeFi server..."
+          echo "Stopping EyeFi server..."
           python $eyefiserver stop /etc/eyefiserver.conf /var/log/eyefiserver.log
        ;;
 
@@ -68,7 +68,7 @@ At http://forum.synology.com/enu/viewtopic.php?f=27&t=58193 the author shows how
 Then stopping/starting should work:
 
     /usr/local/etc/rc.d/S99EyeFiServer.sh stop
-    Stoping EyeFi server...
+    Stopping EyeFi server...
 
 (sometimes the stopping procedure does not finish, which is not so much problematic because the system will probably kill the procedure when the user halts the NAS)
 
