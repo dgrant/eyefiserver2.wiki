@@ -25,6 +25,8 @@ Structure of this package on the target filesystem:
 
 # Installing
 ## Debian and RPM based systems
+Copy the files to the proper folders on your filesystem.
+
 We are badly in need of debian and rpm packages. If you can help out, please submit pull requests. Thanks.
 
 ## QNAP
