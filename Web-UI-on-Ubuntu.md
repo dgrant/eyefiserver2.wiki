@@ -24,4 +24,7 @@ i change the header of the api.cgi file
 from `#!/bin/sh`
 to `#!/bin/bash`
 
+### rigth of www-data
+add by `visudo`
 
+`www-data        ALL=(ALL) NOPASSWD: /etc/init.d/eyefiserver`
