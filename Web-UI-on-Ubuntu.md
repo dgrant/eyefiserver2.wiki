@@ -1,6 +1,10 @@
 
 ## configure Apache CGI 
 
+To do first active cgi:
+`a2enmod cgi`
+`service apache2 restart`
+
 If the api.cgi file was here : /var/www/html/eyefiserver2
 
 the correct Directives for the apache webserver :80
@@ -11,6 +15,7 @@ the correct Directives for the apache webserver :80
 `Allow from all`
 `AddHandler cgi-script cgi`
 `</Directory>`
+
 
 ## hack for Ubuntu
 On Ubuntu 14.04 after the configuration of the Apache WebServer for CGI , i have this anomalie in the apache logerror and no data in the WebUI
