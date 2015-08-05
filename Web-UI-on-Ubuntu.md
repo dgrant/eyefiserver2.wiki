@@ -5,13 +5,12 @@ If the api.cgi file was here : /var/www/html/eyefiserver2
 
 the correct Directives for the apache webserver :80
 
-`<Directory "/var/www/html/eyefiserver2">
-AllowOverride None
-Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
-Order allow,deny
-Allow from all
-AddHandler cgi-script cgi
-</Directory>`
+`<Directory "/var/www/html/eyefiserver2">`
+`AllowOverride None Options +ExecCGI -MultiViews `
+`Order allow,deny`
+`Allow from all`
+`AddHandler cgi-script cgi`
+`</Directory>`
 
 ## hack for Ubuntu
 On Ubuntu 14.04 after the configuration of the Apache WebServer for CGI , i have this anomalie in the apache logerror and no data in the WebUI
